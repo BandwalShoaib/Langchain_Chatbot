@@ -1,0 +1,8 @@
+langchain-classic
+langchain_community
+transformers
+torch
+gradio
+requests
+orjson
+pyowm
